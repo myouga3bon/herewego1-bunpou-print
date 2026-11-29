@@ -2,6 +2,10 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>スマイルプリント【Here We Go】（１年）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -693,6 +697,16 @@
   .selector-actions button:hover { background:#fef2f8; }
   #selCount { font-weight:800; color:#ec4899; }
   @media print { #selectorPage { display:none !important; } }
+</style>
+<style id="sp-view">/* スマホ表示（画面のみ・印刷は変えない） */
+@media screen and (max-width:700px){
+ .selector-groups{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+ .page-header-row{flex-wrap:wrap;gap:6px}
+ .toolbar{flex-wrap:wrap}
+ #printArea{zoom:.48}
+ #selectorPage{padding-left:8px !important;padding-right:8px !important}
+ #selectorPage [class*="corner"] [class*="grid"],#selectorPage [class*="cards"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
 </style>
 </head>
 <body>
